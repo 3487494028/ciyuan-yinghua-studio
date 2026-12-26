@@ -1,0 +1,53 @@
+{
+  "version": "3.0.0",
+  "displayVersion": "v3.9.0",
+  "date": "2026-12-27",
+  "channel": "stable",
+  "repo": "3487494028/ciyuan-yinghua-studio",
+  "feed": {
+    "githubRaw": "https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+    "domestic": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://ghproxy.net/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json",
+      "https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"
+    ]
+  },
+  "update": {
+    "name": "update-v3.9.0.zip",
+    "size": 12621412,
+    "sha256": "5e89e1dce29bf4fef126955fd986ea68b9cacdb8fbb0facf2185ecf583c4c38f",
+    "mirrors": [
+      {
+        "id": "m1",
+        "name": "qu.ax 永久直链",
+        "url": "https://qu.ax/x/Dxegp.zip",
+        "headers": {
+          "Referer": "https://qu.ax/Dxegp"
+        }
+      }
+    ]
+  },
+  "manifest": {
+    "product": "h3-tela-studio",
+    "version": "3.0.0",
+    "displayVersion": "v3.9.0",
+    "date": "2026-12-27",
+    "notes": "# 次元映画 Studio v3.9.0（3.0.0）· 模型下载中心扩容 / 深度视频 / 修复与体验更新\n\n- 发布日期：2026-12-27\n- 内部版本：3.0.0（显示版本 v3.9.0）\n- 在线升级要求：当前版本 ≥ 2.8.0（v3.6.0）。v3.5.1 及更早版本请下载完整包。\n- 增量包：`update-v3.9.0.zip`（约 12.1 MB，22 个程序文件；只替换程序文件，不改动模型、素材、历史作品、设置与缓存）。\n\n## 本版更新（含 v3.6.0 之后全部变化）\n\n### 模型下载中心与识别\n- 新增「Pika H3 / LoRA」下载标签，共 17 款 LoRA：Pika H3 Flex Turbo 7 款（4 步轻量 r32、4 步完整、8 步 HD、2 步 Draft）、lightx2v 官方 4 步 FL/Ref、larryvrh 4 步、TaoMate 3 步、fal 写实人像、akatz 角色替换、H3-Image 扩图 / 角色替换。\n- 热门主模型新增 H3-Image INT4（11 款可选）；模型下载中心合计 35 项。\n- 新增 Pika Turbo 4 / 8 / 2 步、TaoMate 3 步、larryvrh 4 步预设；未安装对应 LoRA 的预设自动隐藏，并修复纯步数预设未显式传 `steps` 的问题。\n- 说明：Pika 官方非 Turbo Flex 需要专用 6-NFE 采样契约，当前 tela 内核未实现，故只收录官方 Pika Turbo LoRA 系列。\n- 主模型识别：模型目录自动兼容选到 ComfyUI 根目录、`models` 或直接选到子目录；递归扫描 `diffusion_models` / `unet` / `checkpoints`（大小写不敏感），H3-Image 改名后也能按文件头结构识别。\n- LoRA 识别：递归扫描全部子目录，结合文件名特征与文件头 metadata 补回漏识别的 H3 LoRA；新增已识别 LoRA 搜索与「其他模型 / 未识别」折叠诊断。\n- 下载提醒：缺核心组件、生图主模型、DA3 或加速 LoRA 均带一键下载按钮；已有可用替代主模型时不再误报缺官方 Ref2VA / FL2VA。\n\n### 视频转白模（Depth Anything 3）\n- 「视频转白模」独立为第 5 个创作模式，使用字节跳动 Depth Anything 3 Base（`depth_anything_3_base.safetensors`，约 516 MB），无需提示词，只上传 1 段视频。\n- 支持 504 / 602 / 714 三档推理分辨率与「白模灰阶 / 彩色深度图」两种样式，保留原声，单次最多 300 帧；自动查找并拉起本机 ComfyUI，完成后闲置自动退出释放显存。\n\n### 创作与界面\n- 参考模式拆出「人像替换 / 多图参考」二级切换，人像替换内置「视频转白模视频 → 自动入库并替换主参考视频」流程。\n- 显卡 / 内存自动适配（`auto_gpu_adapt`），首次启动或硬件变化时自动写入推荐设置，可在「设置 → 本机体检」重新适配。\n- 主题深度自定义：主色 / 辅色 / 强调色、圆角、玻璃透明度、辉光强度实时调节并持久化；修复低资源模式下配色不随主题的问题。\n- 2K 无内置文字开机片头（约 3.6 秒），标题 / 副标题由播放器叠加；片头与片库并行预取，启动更快。\n- 小映新形象并缩小占比，任务队列移至左栏小映下方；成片预览按真实比例自适应居中；最近项目底边与左右侧栏对齐。\n- MCP 页新增「豆包工作（电脑版）」自定义连接器 5 项配置（STDIO）；MCP 1.1.0 共 46 个工具，新增 `depth_convert`。\n- 超分 / 二采失败优先翻译为中文原因并保留原始英文摘要；修复手机端新手引导、5 个模式标签与素材标题显示问题。\n\n## 更新方式\n- 打开应用后自动检查更新，或在左下角 / 页脚点击「更新检查」→「下载更新」→「安装并重启」。\n- 安装前自动校验清单 RSA 签名、整包 SHA-256 与包内逐文件哈希；替换前备份旧文件，失败自动回滚。\n- 如果当前版本早于 v3.6.0（2.8.0），请使用完整纯净包进行覆盖安装。",
+    "minimumVersion": "2.8.0",
+    "channel": "stable",
+    "repo": "3487494028/ciyuan-yinghua-studio",
+    "size": 12621412,
+    "sha256": "5e89e1dce29bf4fef126955fd986ea68b9cacdb8fbb0facf2185ecf583c4c38f",
+    "mirrors": [
+      {
+        "id": "m1",
+        "name": "qu.ax 永久直链",
+        "url": "https://qu.ax/x/Dxegp.zip",
+        "headers": {
+          "Referer": "https://qu.ax/Dxegp"
+        }
+      }
+    ]
+  }
+}

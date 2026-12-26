@@ -1,0 +1,26 @@
+{
+  "version": "2.7.1",
+  "displayVersion": "v3.5.1",
+  "date": "2026-12-26",
+  "channel": "stable",
+  "repo": "3487494028/ciyuan-yinghua-studio",
+  "feed": {
+    "githubRaw": "https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+    "domestic": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://ghproxy.net/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json",
+      "https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"
+    ]
+  },
+  "package": {
+    "name": "次元映画_v3.5.1_纯净开源版.zip",
+    "size": 708202217,
+    "sha256": "7ed85f72e58fe145466dedc4b215b3afaa50e06115af1dc60f8aebbf3c7f96ab"
+  },
+  "mirrors": [
+    {"id": "ghproxy", "name": "国内加速 gh-proxy", "url": "https://gh-proxy.com/https://github.com/3487494028/ciyuan-yinghua-studio/releases/download/v3.5.1/次元映画_v3.5.1_纯净开源版.zip"},
+    {"id": "ghproxynet", "name": "国内加速 ghproxy.net", "url": "https://ghproxy.net/https://github.com/3487494028/ciyuan-yinghua-studio/releases/download/v3.5.1/次元映画_v3.5.1_纯净开源版.zip"},
+    {"id": "github", "name": "GitHub 直连", "url": "https://github.com/3487494028/ciyuan-yinghua-studio/releases/download/v3.5.1/次元映画_v3.5.1_纯净开源版.zip"}
+  ]
+}

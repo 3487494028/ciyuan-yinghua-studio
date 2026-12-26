@@ -1,0 +1,9 @@
+# 私钥、用户数据、大文件不进仓库
+*.pem
+*.key
+_publish/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

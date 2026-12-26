@@ -1,9 +1,29 @@
 {
   "sources": [
-    {"id": "ghproxy", "name": "国内加速 gh-proxy", "url": "https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json"},
-    {"id": "ghproxynet", "name": "国内加速 ghproxy.net", "url": "https://ghproxy.net/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json"},
-    {"id": "jsd-fastly", "name": "国内加速 jsDelivr Fastly", "url": "https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"},
-    {"id": "jsd-gcore", "name": "国内加速 jsDelivr Gcore", "url": "https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"},
-    {"id": "github-raw", "name": "GitHub Raw（直连）", "url": "https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json"}
+    {
+      "id": "ghproxy",
+      "name": "国内加速 gh-proxy",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json"
+    },
+    {
+      "id": "ghproxynet",
+      "name": "国内加速 ghproxy.net",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json"
+    },
+    {
+      "id": "jsd-fastly",
+      "name": "国内加速 jsDelivr Fastly",
+      "url": "https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"
+    },
+    {
+      "id": "jsd-gcore",
+      "name": "国内加速 jsDelivr Gcore",
+      "url": "https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"
+    },
+    {
+      "id": "github-raw",
+      "name": "GitHub Raw（直连）",
+      "url": "https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json"
+    }
   ]
 }

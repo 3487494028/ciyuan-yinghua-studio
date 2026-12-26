@@ -1,0 +1,63 @@
+{
+  "version": "2.8.0",
+  "displayVersion": "v3.6.0",
+  "date": "2026-12-26",
+  "channel": "stable",
+  "repo": "3487494028/ciyuan-yinghua-studio",
+  "feed": {
+    "githubRaw": "https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+    "domestic": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://ghproxy.net/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json",
+      "https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"
+    ]
+  },
+  "update": {
+    "name": "update-v3.6.0.zip",
+    "size": 4300733,
+    "sha256": "2b764c71f5ed9482c33d00d5a3f9360922a3c946660557a152a71dd3599f06e1",
+    "mirrors": [
+      {
+        "id": "m1",
+        "name": "qu.ax 永久直链",
+        "url": "https://qu.ax/x/6DXBx.zip",
+        "headers": {
+          "Referer": "https://qu.ax/6DXBx"
+        }
+      },
+      {
+        "id": "m2",
+        "name": "GitHub Release（备用）",
+        "url": "https://github.com/3487494028/ciyuan-yinghua-studio/releases/download/v3.6.0/update-v3.6.0.zip"
+      }
+    ]
+  },
+  "manifest": {
+    "product": "h3-tela-studio",
+    "version": "2.8.0",
+    "displayVersion": "v3.6.0",
+    "date": "2026-12-26",
+    "notes": "# 次元映画 Studio v3.6.0（2.8.0）· V9 主题与成片预览 / 应用更新桥接\n\n- 发布日期：2026-12-26\n- 内部版本：2.8.0（支持从 2.7.1 / v3.5.1 直接在线更新）\n- 更新包：增量更新（仅替换有变化的程序文件，不触碰模型、素材、历史、设置与缓存）\n\n## 本版更新\n- 四套主题全量变量化（含低资源模式），卡片、按钮、输入框、弹窗整套配色随主题切换。\n- 重做成片预览舞台：竖屏/横屏大画幅预览 + 自定义播放控制条（播放/暂停/倍速/静音/进度/全屏），参数标签单行、操作按钮紧随视频。\n- 创作工作台精简：移除快捷入口 / 快捷工具 / 主题中心 / 动态壁纸冗余卡片，保留核心创作区、系统状态、最近项目与任务队列。\n- H3-Image 生图页按模型真实能力设计（参考图数量按模型放开、尺寸比例与采样步数自设）；防呆提醒可忽略。\n- 模型管理加入热门主模型下载中心与自定义直链下载。\n- 外观页内置壁纸扩展为 8 张多风格壁纸；新增开机动画播放器与片头片库管理（默认片头「紫月星轨」，支持上传 MP4 / WebM 与立即预览）。\n- 应用更新桥接：自动检查自有 GitHub 仓库签名清单，国内加速线路并行读取，更新弹窗展示说明，一键下载、验签、备份替换并自动重启；失败自动回滚。\n\n## 更新方式\n- 应用启动约 4 秒后会自动检查更新；发现 v3.6.0 后在页脚「更新检查」处提示，点击打开更新弹窗，点「下载更新」→「安装并重启」。\n- 2.7.1 及以上可直接在线更新；低于 2.7.1 请下载完整包。",
+    "minimumVersion": "2.7.1",
+    "channel": "stable",
+    "repo": "3487494028/ciyuan-yinghua-studio",
+    "size": 4300733,
+    "sha256": "2b764c71f5ed9482c33d00d5a3f9360922a3c946660557a152a71dd3599f06e1",
+    "mirrors": [
+      {
+        "id": "m1",
+        "name": "qu.ax 永久直链",
+        "url": "https://qu.ax/x/6DXBx.zip",
+        "headers": {
+          "Referer": "https://qu.ax/6DXBx"
+        }
+      },
+      {
+        "id": "m2",
+        "name": "GitHub Release（备用）",
+        "url": "https://github.com/3487494028/ciyuan-yinghua-studio/releases/download/v3.6.0/update-v3.6.0.zip"
+      }
+    ]
+  }
+}

@@ -15,15 +15,15 @@
   },
   "update": {
     "name": "update-v3.6.0.zip",
-    "size": 4300733,
-    "sha256": "2b764c71f5ed9482c33d00d5a3f9360922a3c946660557a152a71dd3599f06e1",
+    "size": 4300875,
+    "sha256": "e960624613b6f957abc959770195e9dc7ba3839b8c0f45268ab2e4167eb493b0",
     "mirrors": [
       {
         "id": "m1",
         "name": "qu.ax 永久直链",
-        "url": "https://qu.ax/x/6DXBx.zip",
+        "url": "https://qu.ax/x/CjZ9G.zip",
         "headers": {
-          "Referer": "https://qu.ax/6DXBx"
+          "Referer": "https://qu.ax/CjZ9G"
         }
       },
       {
@@ -42,15 +42,15 @@
     "minimumVersion": "2.7.1",
     "channel": "stable",
     "repo": "3487494028/ciyuan-yinghua-studio",
-    "size": 4300733,
-    "sha256": "2b764c71f5ed9482c33d00d5a3f9360922a3c946660557a152a71dd3599f06e1",
+    "size": 4300875,
+    "sha256": "e960624613b6f957abc959770195e9dc7ba3839b8c0f45268ab2e4167eb493b0",
     "mirrors": [
       {
         "id": "m1",
         "name": "qu.ax 永久直链",
-        "url": "https://qu.ax/x/6DXBx.zip",
+        "url": "https://qu.ax/x/CjZ9G.zip",
         "headers": {
-          "Referer": "https://qu.ax/6DXBx"
+          "Referer": "https://qu.ax/CjZ9G"
         }
       },
       {

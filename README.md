@@ -3,8 +3,8 @@
 本仓库是 **次元映画 Studio（Windows 本地 AI 视频工作台）** 的官方更新桥接与发布说明仓库：
 应用会定时/手动读取仓库根目录的签名清单 `update.json`，拿到新版本号、更新说明与**国内加速下载线路**后完成更新。
 
-- 应用项目：`h3-tela-studio`（内部版本号三段式，如 `2.8.0` = `v3.6.0`）
-- 当前线上版本：**v3.6.0（2.8.0）**，最低可在线升级版本 **2.7.1（v3.5.1）**
+- 应用项目：`h3-tela-studio`（内部版本号三段式，如 `3.0.0` = `v3.9.0`）
+- 当前线上版本：**v3.9.0（3.0.0）**，最低可在线升级版本 **2.8.0（v3.6.0）**
 - 更新清单位置：`update.json`（RSA-2048 + SHA-256 签名，客户端用内置公钥 `bridge/update-trust.json` 验签）
 - 国内加速线路（更新源清单，已实测 2026-12-26 可用）：
   - `https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json`
@@ -12,9 +12,12 @@
   - `https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json`
   - `https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json`
   - GitHub 直连（备用）：`https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json`
-- v3.6.0 增量更新包：`update-v3.6.0.zip`（4.3 MB，17 个文件，仅替换程序文件；SHA-256 `4cd40e50f9945067a98d92d0665bc6b4c9e7906d2cc4dcba4d951d1a6858a699`）
-  - 国内直链：`https://qu.ax/x/lgZIH.zip`（永久有效；下载请求需带 `Referer: https://qu.ax/lgZIH`，应用已内置）
-  - 备用地址：`https://github.com/3487494028/ciyuan-yinghua-studio/releases/download/v3.6.0/update-v3.6.0.zip`（同步上传 GitHub Release 后可用）
+- v3.9.0 增量更新包：`update-v3.9.0.zip`（12.1 MB，22 个程序文件，仅替换程序文件；SHA-256 `5e89e1dce29bf4fef126955fd986ea68b9cacdb8fbb0facf2185ecf583c4c38f`）
+  - 国内直链：`https://qu.ax/x/Dxegp.zip`（永久有效；下载请求需带 `Referer: https://qu.ax/Dxegp`，应用已内置）
+  - 更新时间：2026-12-27
+  - 更新说明：[`releases/v3.9.0/notes.md`](releases/v3.9.0/notes.md)
+  - 本版重点：模型下载中心扩至 35 项（Pika H3 Flex Turbo LoRA 7 款 + 17 款 LoRA 总目录、H3-Image INT4 主模型）；主模型 / LoRA 识别强化（目录自动归位、递归扫描、文件头与 metadata 识别、未识别诊断）；视频转白模升级为独立的 Depth Anything 3 深度视频模式；Pika / TaoMate / larryvrh 预设与下载提醒联动；显卡自动适配、主题深度自定义、2K 片头与豆包 MCP 配置等。
+- 历史版本：v3.6.0 增量包（4.3 MB，`update-v3.6.0.zip`，SHA-256 `4cd40e50f9945067a98d92d0665bc6b4c9e7906d2cc4dcba4d951d1a6858a699`，qu.ax `https://qu.ax/x/lgZIH.zip`）保留在 `releases/v3.6.0/`。
 
 ## 目录结构
 
@@ -22,7 +25,9 @@
 update.json                      # 当前线上版本清单（已签名，应用读这个）
 bridge/update-sources.json       # 应用内置的多线路更新源（国内加速优先）
 bridge/update-trust.json         # 应用内置的验签公钥（modulus / exponent）
-releases/v3.6.0/release.json     # v3.6.0 元数据（版本、日期、更新包大小/SHA256、下载线路）
+releases/v3.9.0/release.json     # v3.9.0 元数据（版本、日期、更新包大小/SHA256、下载线路）
+releases/v3.9.0/notes.md         # v3.9.0 更新说明
+releases/v3.6.0/release.json     # v3.6.0 元数据（历史）
 releases/v3.6.0/notes.md         # v3.6.0 更新说明
 releases/v3.5.1/release.json     # v3.5.1 基线元数据
 releases/v3.5.1/notes.md         # v3.5.1 基线说明
@@ -32,23 +37,23 @@ docs/UPDATE_GUIDE.md             # 每次发版如何生成更新包、签清单
 
 ## 使用方式（用户侧）
 
-1. 使用 v3.6.0 及以上版本，或已打补丁的 v3.5.1（2.7.1）。
+1. 当前版本为 v3.6.0（2.8.0）及以上：直接在线更新到 v3.9.0。
 2. 点击界面左下角/页脚的 **「更新检查」**，或等待应用启动后自动检查。
 3. 有新版本时，应用显示版本说明与可用下载线路，按顺序自动回退线路下载、断点续传；
    下载完成后校验清单签名、整包 SHA-256 与包内每个文件哈希，然后一键安装并重启。
 4. 安装时自动备份旧文件，失败回滚；不触碰模型、素材、历史作品、缓存和设置。
 
-> v3.5.1 旧包内置更新源为空且启动器不支持安装器，如无法检查更新，请从仓库 release notes 获取
-> 完整包 v3.6.0；或使用仓库中 `bridge/` 的 `update-sources.json` / `update-trust.json` 与最新 `updater.py`。
+> v3.5.1 及更早版本低于在线升级最低版本（2.8.0），应用会提示下载完整包；请获取 v3.9.0 完整纯净包进行安装，
+> 或先升级到 v3.6.0 后再使用在线更新。增量包只包含 v3.6.0 → v3.9.0 之间变化的程序文件。
 
 ## 发布者：每次更新如何发到本仓库
 
 详见 [`docs/UPDATE_GUIDE.md`](docs/UPDATE_GUIDE.md)。简要流程：
 
 1. 用 `tools/publish_update.py pack` 对比新旧纯净包目录，生成带签名 `manifest.json` 的增量更新 zip（只含变化的程序文件）。
-2. 把增量 zip 上传到可直链访问的 HTTPS 托管（目前用 qu.ax 永久直链；GitHub Releases 可作备用镜像）。
+2. 把增量 zip 上传到可直链访问的 HTTPS 托管（目前用 qu.ax 永久直链）。
 3. 用 `tools/publish_update.py release` 生成新的 `update.json`、`releases/<版本>/release.json` 与 `notes.md`。
-4. 把 `update.json`、`releases/<版本>/`、`bridge/` 提交到本仓库 `main` 分支。
+4. 把 `update.json`、`releases/<版本>/`、`README.md` 提交到本仓库 `main` 分支。
 5. 应用在下一次检查更新时即可收到新版本信息并下载、验签、安装。
 
 ## 安全

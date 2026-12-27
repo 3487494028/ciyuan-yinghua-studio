@@ -12,11 +12,11 @@
   - `https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json`
   - `https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json`
   - GitHub 直连（备用）：`https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json`
-- v3.9.2 增量更新包：`update-v3.9.2.zip`（646 KB，13 个程序文件，仅替换程序文件；SHA-256 `7cc61d7cde33ba0698ab4863aeb3cb9acbfd02fa364675d47d0d3d39deb5776e`）
-  - 国内直链：`https://qu.ax/x/NfWmz.zip`（永久有效；下载请求需带 `Referer: https://qu.ax/NfWmz`，应用已内置）
+- v3.9.2 增量更新包：`update-v3.9.2.zip`（647 KB，13 个程序文件，仅替换程序文件；SHA-256 `9cf72e56f7e101c8a9bc883514166cee093bd137387b67f91841a7f82b2f4e7a`）
+  - 国内直链：`https://qu.ax/x/XML6e.zip`（永久有效；下载请求需带 `Referer: https://qu.ax/XML6e`，应用已内置）
   - 更新时间：2026-12-27
   - 更新说明：[`releases/v3.9.2/notes.md`](releases/v3.9.2/notes.md)
-  - 本版重点：参考生视频 / 多图参考 / 人像替换页保留 9 图 + 3 视频 + 3 音频，新增「二采」开关（官方 Latent 双采样走 Tela 单内核、低显存二采走 ComfyUI、高配 SelfLift 缺底座锁定），独立二采页移除；Tela 内核卡片与手机端新增自定义 `tela.exe` 路径输入；**新手引导重做为桌面 8 步 / 手机 7 步**（新增二采与放大、Tela / ComfyUI 省资源、作品 / 素材 / 手机局域网、更新与防呆，末页功能地图可一键跳转各页面）；修复桌面二采条挤压、手机提醒遮挡与低显存二采误报缺加速 LoRA。
+  - 本版重点：参考生视频 / 多图参考 / 人像替换页保留 9 图 + 3 视频 + 3 音频，新增「二采」开关（官方 Latent 双采样走 Tela 单内核、低显存二采走 ComfyUI、高配 SelfLift 缺底座锁定），独立二采页移除；Tela 内核卡片与手机端新增自定义 `tela.exe` 路径输入；**新手引导重做为桌面 8 步 / 手机 7 步**（新增二采与放大、Tela / ComfyUI 省资源、作品 / 素材 / 手机局域网、更新与防呆，末页功能地图可一键跳转各页面）；修复桌面二采条挤压、手机提醒遮挡与低显存二采误报缺加速 LoRA；桌面页脚「更新检查」新增可见更新提示（启动检查发现新版后高亮并显示「发现 vX.Y.Z」「下载中」「可安装」徽标）。
 - 历史版本：v3.9.0 增量包（12.1 MB，`update-v3.9.0.zip`，SHA-256 `5e89e1dce29bf4fef126955fd986ea68b9cacdb8fbb0facf2185ecf583c4c38f`，qu.ax `https://qu.ax/x/Dxegpw.zip`）保留在 `releases/v3.9.0/`；v3.6.0 增量包（4.3 MB）保留在 `releases/v3.6.0/`。
 
 ## 目录结构

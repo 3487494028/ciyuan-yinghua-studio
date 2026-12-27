@@ -1,0 +1,53 @@
+{
+  "version": "3.0.2",
+  "displayVersion": "v3.9.2",
+  "date": "2026-12-27",
+  "channel": "stable",
+  "repo": "3487494028/ciyuan-yinghua-studio",
+  "feed": {
+    "githubRaw": "https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+    "domestic": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://ghproxy.net/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json",
+      "https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"
+    ]
+  },
+  "update": {
+    "name": "update-v3.9.2.zip",
+    "size": 646376,
+    "sha256": "7cc61d7cde33ba0698ab4863aeb3cb9acbfd02fa364675d47d0d3d39deb5776e",
+    "mirrors": [
+      {
+        "id": "m1",
+        "name": "qu.ax 永久直链",
+        "url": "https://qu.ax/x/NfWmz.zip",
+        "headers": {
+          "Referer": "https://qu.ax/NfWmz"
+        }
+      }
+    ]
+  },
+  "manifest": {
+    "product": "h3-tela-studio",
+    "version": "3.0.2",
+    "displayVersion": "v3.9.2",
+    "date": "2026-12-27",
+    "notes": "# 次元映画 Studio v3.9.2（3.0.2）· 参考页二采 / 内核与路径 / 8 步新手引导\n\n- 发布日期：2026-12-27 ｜ 内部版本 3.0.2 ｜ 最低在线升级版本 3.0.0（v3.9.0），更早版本请下载完整纯净包。\n- 增量包 `update-v3.9.2.zip`（646 KB，13 个程序文件）：只替换程序与二采工作流副本，不触碰模型、素材、历史、缓存与设置。\n\n## 重点更新\n1. **参考页二采开关**：参考生视频 / 多图参考 / 人像替换保留 9 图 + 3 视频 + 3 音频；素材只放一次只喂一采，二采只吃一采 latent。三套模式：官方 Latent 双采样（Tela 原生、默认推荐、只开 Tela 不碰 ComfyUI）、低显存二采 · 时间分块（ComfyUI，按需启动，8GB 默认 2–15 秒 / 0.3→0.8MP / 68 帧分块，超过 360 帧拦截）、高配 SelfLift（缺底座锁定，模板不支持多参考）。独立「二采」页面（桌面导航与手机底栏 tab）已移除。\n2. **内核与省资源**：Studio 启动不自动启动任何内核；Tela 普通生成按需启动；ComfyUI 只在提交 ComfyUI 任务且开启「提交 ComfyUI 任务时自动启动内核」时拉起，用完可点「停止内核」。Tela 内核卡片与手机「我的」新增自定义 `tela.exe` 路径输入（留空恢复自带 0.5.25）。「当前创作内核」目前仅为偏好标记，普通生成仍走 Tela。内置保留 Tela 0.5.25 自编译内核、ComfyUI 0.48.2，不下载 SelfLift 底座。\n3. **新手引导重做**：桌面 5 步 → **8 步**，手机 5 步 → **7 步**；新增二采与视频放大、Tela / ComfyUI 省资源、作品 / 素材 / 手机局域网、在线更新与防呆；末页功能地图可一键跳转各页面；引导键升级 v2，老用户也会看到新版引导。\n4. **UI 修复**：桌面二采条全宽紧凑 + 自定义开关；手机防呆提醒内嵌不再遮挡二采卡片；低显存二采模板自带加速 LoRA 不再误报缺加速 LoRA；刷新静态资源与手机 Service Worker 缓存。\n5. **在线更新兼容**：二采工作流副本放在 `webui/static/workflows/` 自动回退读取，v3.9.0 旧更新器白名单可直接接受本次增量包。\n\n详细说明见仓库 `releases/v3.9.2/notes.md` 与 README。已验证：语法检查、桌面 / 手机无头 UI 探针、官方 Latent 二采（22 帧 864×480→1088×608，约 150 秒，Tela 单内核，峰值显存 7.48GB）、低显存二采（56 帧 1216×672 / 2.33 秒，约 281.6 秒）、v3.9.0→v3.9.2 在线更新 E2E（13 文件）。",
+    "minimumVersion": "3.0.0",
+    "channel": "stable",
+    "repo": "3487494028/ciyuan-yinghua-studio",
+    "size": 646376,
+    "sha256": "7cc61d7cde33ba0698ab4863aeb3cb9acbfd02fa364675d47d0d3d39deb5776e",
+    "mirrors": [
+      {
+        "id": "m1",
+        "name": "qu.ax 永久直链",
+        "url": "https://qu.ax/x/NfWmz.zip",
+        "headers": {
+          "Referer": "https://qu.ax/NfWmz"
+        }
+      }
+    ]
+  }
+}

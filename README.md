@@ -3,21 +3,21 @@
 本仓库是 **次元映画 Studio（Windows 本地 AI 视频工作台）** 的官方更新桥接与发布说明仓库：
 应用会定时/手动读取仓库根目录的签名清单 `update.json`，拿到新版本号、更新说明与**国内加速下载线路**后完成更新。
 
-- 应用项目：`h3-tela-studio`（内部版本号三段式，如 `3.0.0` = `v3.9.0`）
-- 当前线上版本：**v3.9.0（3.0.0）**，最低可在线升级版本 **2.8.0（v3.6.0）**
+- 应用项目：`h3-tela-studio`（内部版本号三段式，如 `3.0.2` = `v3.9.2`）
+- 当前线上版本：**v3.9.2（3.0.2）**，最低可在线升级版本 **3.0.0（v3.9.0）**
 - 更新清单位置：`update.json`（RSA-2048 + SHA-256 签名，客户端用内置公钥 `bridge/update-trust.json` 验签）
-- 国内加速线路（更新源清单，已实测 2026-12-26 可用）：
+- 国内加速线路（更新源清单）：
   - `https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json`
   - `https://ghproxy.net/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json`
   - `https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json`
   - `https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json`
   - GitHub 直连（备用）：`https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json`
-- v3.9.0 增量更新包：`update-v3.9.0.zip`（12.1 MB，22 个程序文件，仅替换程序文件；SHA-256 `5e89e1dce29bf4fef126955fd986ea68b9cacdb8fbb0facf2185ecf583c4c38f`）
-  - 国内直链：`https://qu.ax/x/Dxegp.zip`（永久有效；下载请求需带 `Referer: https://qu.ax/Dxegp`，应用已内置）
+- v3.9.2 增量更新包：`update-v3.9.2.zip`（646 KB，13 个程序文件，仅替换程序文件；SHA-256 `7cc61d7cde33ba0698ab4863aeb3cb9acbfd02fa364675d47d0d3d39deb5776e`）
+  - 国内直链：`https://qu.ax/x/NfWmz.zip`（永久有效；下载请求需带 `Referer: https://qu.ax/NfWmz`，应用已内置）
   - 更新时间：2026-12-27
-  - 更新说明：[`releases/v3.9.0/notes.md`](releases/v3.9.0/notes.md)
-  - 本版重点：模型下载中心扩至 35 项（Pika H3 Flex Turbo LoRA 7 款 + 17 款 LoRA 总目录、H3-Image INT4 主模型）；主模型 / LoRA 识别强化（目录自动归位、递归扫描、文件头与 metadata 识别、未识别诊断）；视频转白模升级为独立的 Depth Anything 3 深度视频模式；Pika / TaoMate / larryvrh 预设与下载提醒联动；显卡自动适配、主题深度自定义、2K 片头与豆包 MCP 配置等。
-- 历史版本：v3.6.0 增量包（4.3 MB，`update-v3.6.0.zip`，SHA-256 `4cd40e50f9945067a98d92d0665bc6b4c9e7906d2cc4dcba4d951d1a6858a699`，qu.ax `https://qu.ax/x/lgZIH.zip`）保留在 `releases/v3.6.0/`。
+  - 更新说明：[`releases/v3.9.2/notes.md`](releases/v3.9.2/notes.md)
+  - 本版重点：参考生视频 / 多图参考 / 人像替换页保留 9 图 + 3 视频 + 3 音频，新增「二采」开关（官方 Latent 双采样走 Tela 单内核、低显存二采走 ComfyUI、高配 SelfLift 缺底座锁定），独立二采页移除；Tela 内核卡片与手机端新增自定义 `tela.exe` 路径输入；**新手引导重做为桌面 8 步 / 手机 7 步**（新增二采与放大、Tela / ComfyUI 省资源、作品 / 素材 / 手机局域网、更新与防呆，末页功能地图可一键跳转各页面）；修复桌面二采条挤压、手机提醒遮挡与低显存二采误报缺加速 LoRA。
+- 历史版本：v3.9.0 增量包（12.1 MB，`update-v3.9.0.zip`，SHA-256 `5e89e1dce29bf4fef126955fd986ea68b9cacdb8fbb0facf2185ecf583c4c38f`，qu.ax `https://qu.ax/x/Dxegpw.zip`）保留在 `releases/v3.9.0/`；v3.6.0 增量包（4.3 MB）保留在 `releases/v3.6.0/`。
 
 ## 目录结构
 
@@ -25,26 +25,25 @@
 update.json                      # 当前线上版本清单（已签名，应用读这个）
 bridge/update-sources.json       # 应用内置的多线路更新源（国内加速优先）
 bridge/update-trust.json         # 应用内置的验签公钥（modulus / exponent）
-releases/v3.9.0/release.json     # v3.9.0 元数据（版本、日期、更新包大小/SHA256、下载线路）
-releases/v3.9.0/notes.md         # v3.9.0 更新说明
+releases/v3.9.2/release.json     # v3.9.2 元数据（版本、日期、更新包大小/SHA256、下载线路）
+releases/v3.9.2/notes.md         # v3.9.2 更新说明
+releases/v3.9.0/release.json     # v3.9.0 元数据（历史）
 releases/v3.6.0/release.json     # v3.6.0 元数据（历史）
-releases/v3.6.0/notes.md         # v3.6.0 更新说明
 releases/v3.5.1/release.json     # v3.5.1 基线元数据
-releases/v3.5.1/notes.md         # v3.5.1 基线说明
 tools/publish_update.py          # 发布工具：pack（打增量包）/ release（签清单）/ verify（验签）
 docs/UPDATE_GUIDE.md             # 每次发版如何生成更新包、签清单、更新仓库
 ```
 
 ## 使用方式（用户侧）
 
-1. 当前版本为 v3.6.0（2.8.0）及以上：直接在线更新到 v3.9.0。
+1. 当前版本为 **v3.9.0（3.0.0）及以上**：直接在线更新到 **v3.9.2（3.0.2）**。
 2. 点击界面左下角/页脚的 **「更新检查」**，或等待应用启动后自动检查。
 3. 有新版本时，应用显示版本说明与可用下载线路，按顺序自动回退线路下载、断点续传；
    下载完成后校验清单签名、整包 SHA-256 与包内每个文件哈希，然后一键安装并重启。
 4. 安装时自动备份旧文件，失败回滚；不触碰模型、素材、历史作品、缓存和设置。
 
-> v3.5.1 及更早版本低于在线升级最低版本（2.8.0），应用会提示下载完整包；请获取 v3.9.0 完整纯净包进行安装，
-> 或先升级到 v3.6.0 后再使用在线更新。增量包只包含 v3.6.0 → v3.9.0 之间变化的程序文件。
+> v3.6.0 / v3.7.0 / v3.8.0 等低于 3.0.0 的版本不在本次增量包适用范围内，应用会提示先升级或下载完整纯净包 `次元映画_v3.9.2_纯净开源版.zip` 覆盖安装。
+> 增量包只包含 v3.9.0 → v3.9.2 之间变化的程序文件与 `webui/static/workflows` 二采工作流副本；旧版 v3.9.0 的更新器白名单可直接接受。
 
 ## 发布者：每次更新如何发到本仓库
 

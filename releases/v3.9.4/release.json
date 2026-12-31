@@ -1,0 +1,53 @@
+{
+  "version": "3.0.4",
+  "displayVersion": "v3.9.4",
+  "date": "2026-12-31",
+  "channel": "stable",
+  "repo": "3487494028/ciyuan-yinghua-studio",
+  "feed": {
+    "githubRaw": "https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+    "domestic": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://ghproxy.net/https://raw.githubusercontent.com/3487494028/ciyuan-yinghua-studio/main/update.json",
+      "https://fastly.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json",
+      "https://gcore.jsdelivr.net/gh/3487494028/ciyuan-yinghua-studio@main/update.json"
+    ]
+  },
+  "update": {
+    "name": "update-v3.9.4.zip",
+    "size": 45645845,
+    "sha256": "1c1eb39fa4e332cbdb3d9fc4f8e458e99ce578595c167678c3749c80784e4ea2",
+    "mirrors": [
+      {
+        "id": "m1",
+        "name": "qu.ax 永久直链",
+        "url": "https://qu.ax/x/KSGwT.zip",
+        "headers": {
+          "Referer": "https://qu.ax/KSGwT"
+        }
+      }
+    ]
+  },
+  "manifest": {
+    "product": "h3-tela-studio",
+    "version": "3.0.4",
+    "displayVersion": "v3.9.4",
+    "date": "2026-12-31",
+    "notes": "# 次元映画 v3.9.4（应用 3.0.4）更新说明\n\n本次为程序文件增量更新，只替换程序文件，不触碰模型、素材、作品、缓存与设置；安装完成后自动重启 Studio 生效。\n\n## 修复\n\n- **采样预览恢复**：升级为自编译 Tela 0.6.1 内核，修复采样预览帧尺寸未取偶数导致 `/v1/videos/{id}/preview` 返回 500 的问题，生成过程中每一步都能正常看到预览。\n- **逐帧质检不再误报镜头切换**：质检会识别硬切镜头边界并排除切点处的告警帧，正常分镜切换不再被标成「画面异常」（告警里会注明「已排除 N 处镜头切换」）。\n- **CFG > 1 不再因空负面词报错**：CFG 大于 1 且未填反向提示词时自动补一组通用负面词并写日志；相关英文报错也会映射成中文处理提示。\n- **开机动画**：修复开机动画延迟与首帧不同步。\n- **新装机器打开放大 / 二采面板报错**：修复未选模型目录（无任何模型）时 `/api/upscale/models`、`/api/secondpass/workflows`、`/api/comfy/status` 返回 500 的问题（挑 TaoMate 放大底模时未处理空源视频）。\n\n## 新增\n\n- **H3X 第三内核接入（实验性）**：随包附带自研 `bin/h3x.exe`；设置 → 引擎与内核新增「创作内核切换」与「H3X 内核」卡片（h3x.exe 路径、H3X Core 目录、Bridge 地址、运行 Python、检测出片环境、启动 / 停止 H3X Bridge、自动启动开关）。当前接入文生视频；未配置完整 H3X Core 的电脑只提示缺失项，不影响 Tela / ComfyUI，默认内核仍为 Tela。\n- **素材库文件夹视图**（桌面 + 手机）：根目录文件夹卡片、面包屑进入 / 返回、新建 / 重命名 / 删除文件夹、移动素材到文件夹、上传直接归属当前文件夹。\n- **开机动画总开关**：设置里可关闭开机动画，下次启动直接进入工作台（片头文件保留）。\n\n## 其他\n\n- 新增 `webui/h3x_kernel.py`、`bin/h3x.exe`，并在 `bin/` 与 `python/` 随包附带 VC++ 运行库（MSVCP140 / MSVCP140_1 / MSVCP140_ATOMIC_WAIT / VCRUNTIME140 / VCRUNTIME140_1），未安装 Visual C++ 运行库的其他电脑也能直接启动 tela / h3x。\n- 版本号 3.0.4 / v3.9.4：页脚版本标识、新手引导「本版」说明、手机端 Service Worker 缓存版本同步更新。\n- 默认内核与参数不变，无需重新配置；模型、素材、历史作品与设置保持原样。",
+    "minimumVersion": "3.0.0",
+    "channel": "stable",
+    "repo": "3487494028/ciyuan-yinghua-studio",
+    "size": 45645845,
+    "sha256": "1c1eb39fa4e332cbdb3d9fc4f8e458e99ce578595c167678c3749c80784e4ea2",
+    "mirrors": [
+      {
+        "id": "m1",
+        "name": "qu.ax 永久直链",
+        "url": "https://qu.ax/x/KSGwT.zip",
+        "headers": {
+          "Referer": "https://qu.ax/KSGwT"
+        }
+      }
+    ]
+  }
+}
